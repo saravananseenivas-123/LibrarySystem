@@ -1,7 +1,7 @@
 # Library-Management-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225240139 
+# Name: SARAVANAN S
+# Date: 04/11/2026
 
 
 # AIM:
@@ -38,6 +38,9 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1057" height="850" alt="image" src="https://github.com/user-attachments/assets/7869844b-6b24-45dd-8c77-d3bada21fd72" />
+
+
 
 
 
@@ -58,6 +61,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1084" height="861" alt="image" src="https://github.com/user-attachments/assets/d9684cc7-15c1-481f-826f-544513281944" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +71,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1058" height="714" alt="image" src="https://github.com/user-attachments/assets/8344114e-1b77-459e-9f4d-8da895be306a" />
 
 
 # PACKAGE DIAGRAM:
@@ -77,6 +82,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="1061" height="794" alt="image" src="https://github.com/user-attachments/assets/2796fd23-c883-4715-b697-6b4e56d44d66" />
 
 
 
@@ -96,6 +102,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1069" height="864" alt="image" src="https://github.com/user-attachments/assets/8c91f94e-8037-48bc-adb9-f8b07c683176" />
 
 
 
@@ -118,6 +125,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1089" height="862" alt="image" src="https://github.com/user-attachments/assets/a0e50297-edc3-48bc-b7c9-b902f07162e1" />
 
 
 
@@ -125,4 +133,5 @@ Plan and understand the detailed functionality of an existing or future scenario
 # RESULT
 
 Thus the project to develop Library Management System was developed using Star UML Software is done successfully.
+
 
